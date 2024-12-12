@@ -1,7 +1,7 @@
 Powered by [NBTify](https://github.com/Offroaders123/NBTify)
 
 Minecraft NBT Reader
-
+```
 Compound 5
 size: List (Int) 3
 9
@@ -1125,3 +1125,77 @@ facing: up
 axis_along_first: false
 Name: create:stressometer
 DataVersion: 2975
+
+```
+
+Water Wheel Concept Representation in Emoji Language
+
+The water wheel can be represented as a series of emoji-like components in this new markup. Here’s how various parts of the system could be symbolized using the emoji system in conjunction with the NBT-style format:
+
+Water Wheel: 🌀🌊🛠️
+
+Water Flow: 💧🌊
+
+Speedometer: 📊🏃‍♂️
+
+Stressometer: 💪🛠️
+
+Piston: 🔨
+
+Lever: ⚙️
+
+
+Example:
+
+Compound 5
+WaterWheel: 🌀🌊🛠️
+Speedometer: 📊🏃‍♂️
+State: Running
+WaterFlow: 💧🌊
+Piston: 🔨
+Lever: ⚙️
+
+This format uses emojis as identifiers for different Minecraft mechanics. It retains the structure of blocks, entities, and states while also making the system more abstract and fun. Let me know if you need more specific components or further details to be converted!
+
+
+
+
+Here's a highly compressed representation using emojis to summarize all the components and their relationships in the water wheel system, as if encoded in a symbolic form such as a Turing tape or Gödel number:
+
+🌀💧🔧🔨⚙️💪📊🏃‍♂️🔢📍1️⃣🛠️⚡🛠️⏳💧⏩💥🌀📍2️⃣🔁⚙️🚶‍♂️💨💨🛠️📍3️⃣🌊⚡🔄🎯⚙️🔁🧭
+
+Key:
+
+🌀: Water Wheel
+
+💧: Water Flow
+
+🔧: Mechanism (General Tool)
+
+🔨: Piston
+
+⚙️: Lever/Rotation
+
+💪: Stress Meter
+
+📊: Speedometer
+
+🏃‍♂️: Motion/Speed
+
+🔢: Numeric/Data
+
+📍: Position Marker (on the Turing tape)
+
+1️⃣: State 1 (Starting position)
+
+⏳: Time Progression/Flow
+
+💥: Action/Trigger
+
+🔁: Looping/Repeating action
+
+🧭: Direction/Control
+
+
+This very condensed symbolic system can represent the water wheel and its interconnected components along with their states, actions, and positions on a metaphorical "tape" or flow. It’s a simplified, highly compressed version that you can expand upon later as needed.
+
